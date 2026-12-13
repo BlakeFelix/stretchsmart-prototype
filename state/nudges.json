@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-28",
-      "time": "2026-11-28T08:07:27.456469-05:00",
-      "exercise": "Gentle Neck Nod",
-      "exercise_index": 0
-    },
-    {
       "date": "2026-11-29",
       "time": "2026-11-29T08:08:28.292609-05:00",
       "exercise": "Neck Side Tilt",
@@ -89,6 +83,12 @@
       "time": "2026-12-12T08:07:59.046810-05:00",
       "exercise": "Overhead Reach",
       "exercise_index": 14
+    },
+    {
+      "date": "2026-12-13",
+      "time": "2026-12-13T08:08:53.305827-05:00",
+      "exercise": "Shoulder CARs",
+      "exercise_index": 15
     }
   ]
 }
