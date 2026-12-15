@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-11-30",
-      "time": "2026-11-30T08:09:12.478861-05:00",
-      "exercise": "Neck Rotation",
-      "exercise_index": 2
-    },
-    {
       "date": "2026-12-01",
       "time": "2026-12-01T08:00:06.693830-05:00",
       "exercise": "Chin Tuck",
@@ -89,6 +83,12 @@
       "time": "2026-12-14T08:10:04.017330-05:00",
       "exercise": "Wall Angel",
       "exercise_index": 16
+    },
+    {
+      "date": "2026-12-15",
+      "time": "2026-12-15T08:00:57.012091-05:00",
+      "exercise": "Doorway Chest Stretch",
+      "exercise_index": 17
     }
   ]
 }
