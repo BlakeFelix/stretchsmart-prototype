@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-01",
-      "time": "2026-12-01T08:00:06.693830-05:00",
-      "exercise": "Chin Tuck",
-      "exercise_index": 3
-    },
-    {
       "date": "2026-12-02",
       "time": "2026-12-02T08:00:59.338963-05:00",
       "exercise": "Upper Trap Stretch",
@@ -89,6 +83,12 @@
       "time": "2026-12-15T08:00:57.012091-05:00",
       "exercise": "Doorway Chest Stretch",
       "exercise_index": 17
+    },
+    {
+      "date": "2026-12-16",
+      "time": "2026-12-16T08:01:45.472955-05:00",
+      "exercise": "Band Pull-Apart",
+      "exercise_index": 18
     }
   ]
 }
