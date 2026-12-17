@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-02",
-      "time": "2026-12-02T08:00:59.338963-05:00",
-      "exercise": "Upper Trap Stretch",
-      "exercise_index": 4
-    },
-    {
       "date": "2026-12-03",
       "time": "2026-12-03T08:01:45.181597-05:00",
       "exercise": "Levator Scapulae Stretch",
@@ -89,6 +83,12 @@
       "time": "2026-12-16T08:01:45.472955-05:00",
       "exercise": "Band Pull-Apart",
       "exercise_index": 18
+    },
+    {
+      "date": "2026-12-17",
+      "time": "2026-12-17T08:02:37.277643-05:00",
+      "exercise": "External Rotation with Band",
+      "exercise_index": 19
     }
   ]
 }
