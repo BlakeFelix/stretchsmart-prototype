@@ -1,12 +1,6 @@
 {
   "fired": [
     {
-      "date": "2026-12-04",
-      "time": "2026-12-04T08:00:38.804086-05:00",
-      "exercise": "Neck CARs",
-      "exercise_index": 6
-    },
-    {
       "date": "2026-12-05",
       "time": "2026-12-05T08:01:31.557084-05:00",
       "exercise": "Isometric Neck Strengthening",
@@ -89,6 +83,12 @@
       "time": "2026-12-18T08:03:41.776319-05:00",
       "exercise": "Shoulder Internal Rotation Stretch",
       "exercise_index": 20
+    },
+    {
+      "date": "2026-12-19",
+      "time": "2026-12-19T08:04:39.483472-05:00",
+      "exercise": "Shoulder Flexion with Dowel",
+      "exercise_index": 21
     }
   ]
 }
